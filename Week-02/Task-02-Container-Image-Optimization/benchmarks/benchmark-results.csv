@@ -1,0 +1,29 @@
+category,metric,variant,value,unit,notes
+image,image_size,baseline,1368845288,bytes,Docker image inspect
+image,image_size,optimized,369371737,bytes,Docker image inspect
+image,image_size_reduction,optimized,73.02,percent,Reduction compared with baseline
+image,image_space_saved,optimized,999473551,bytes,Saved compared with baseline
+build,buildkit_duration,baseline,160.1,seconds,BuildKit reported duration
+build,buildkit_duration,optimized,638.3,seconds,BuildKit reported duration; affected by network download conditions
+build,gnu_time_elapsed,baseline,164.44,seconds,Docker CLI elapsed time
+build,gnu_time_elapsed,optimized,638.56,seconds,Docker CLI elapsed time
+build,gnu_time_max_rss,baseline,56772,KB,Docker CLI maximum resident set size
+build,gnu_time_max_rss,optimized,59168,KB,Docker CLI maximum resident set size
+memory,runtime_memory,baseline,79.09,MiB,Each of 10 light-workload samples
+memory,runtime_memory,optimized,91.08,MiB,Each of 10 light-workload samples
+memory,runtime_memory_difference,optimized,11.99,MiB,Optimized minus baseline
+memory,runtime_memory_increase,optimized,15.17,percent,Relative to baseline
+latency,initial_average,baseline,4.244,milliseconds,30 sequential requests
+latency,initial_average,optimized,5.827,milliseconds,30 sequential requests
+latency,initial_median,baseline,3.666,milliseconds,30 sequential requests
+latency,initial_median,optimized,5.317,milliseconds,30 sequential requests
+latency,repeated_average,baseline,5.317,milliseconds,90 requests across 3 rounds
+latency,repeated_average,optimized,5.441,milliseconds,90 requests across 3 rounds
+latency,repeated_median,baseline,4.761,milliseconds,90 requests across 3 rounds
+latency,repeated_median,optimized,4.642,milliseconds,90 requests across 3 rounds
+latency,repeated_minimum,baseline,3.013,milliseconds,90 requests across 3 rounds
+latency,repeated_minimum,optimized,2.920,milliseconds,90 requests across 3 rounds
+latency,repeated_maximum,baseline,14.544,milliseconds,90 requests across 3 rounds
+latency,repeated_maximum,optimized,23.869,milliseconds,90 requests across 3 rounds
+security,runtime_user,baseline,root,text,Container runs as uid 0
+security,runtime_user,optimized,appuser,text,Container runs as uid 999
